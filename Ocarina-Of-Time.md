@@ -6,7 +6,7 @@ Navi| <img align= "center" src="https://github.com/Wander97/ClassExample/blob/ma
 ---|---|
 Aparece en| Ocarina of Time|
 Raza| Hada
-Sexo| Mujer
+Sexo| Femenino
 
 -----------------------------
 
