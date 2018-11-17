@@ -33,3 +33,7 @@ Sexo| Mujer
 * En la Batalla Final contra Ganondorf, Navi le dice a Link que no puede ayudarlo debido a que las ondas de oscuridad no le permiten acercarse. Sin embargo, si Link usa el Gancho para acercarse cuando esté paralizado, Navi se posará sobre Ganondorf y dirá "watch out! (cuidado)" al apuntar y disparar.
 * Navi es uno de los pocos personajes que tiene diálogos con audio.
 * Cuando se toca la Canción de Saria ella preguntará: «Quieres hablar con Saria, ¡¿no?!», lo cual puede decir que Navi se siente celosa de Saria.
+
+> Majora's Mask: 
+
+> Volver al inicio: [Home] (https://github.com/Wander97/ClassExample/wiki)
