@@ -2,7 +2,7 @@ Taya
 ------
 
 
-Taya| <img align= "center" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/navi_by_polarstar-dc3ly6z.png"> |
+Taya| <img align= "center" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/MM3D_Tatl.png"> |
 ---|---|
 Aparece en| Majora's Mask|
 Raza| Hada
@@ -11,30 +11,43 @@ Familia| Tael (hermano)
 
 -----------------------------
 
- > ¡Soy el hada Navi! ¡El Gran Árbol Deku me pidió que fuera tu compañera! ¡Me alegro de conocerte!
+ > Llévame contigo y te ayudaré. ¿Trato hecho? Por favor... ¡Bien! ¡Así que ya está hecho! Ahora bien, seré tu compañera... Por lo menos hasta que cojamos a ese Skull Kid... Mi nombre es Taya. Así que, eh, encantada de conocerte o lo que sea...
 
 ## **Apariciones**
 
-1. The Legend Of Zelda: Ocarina Of Time
-2. The Legend Of Zelda: Majora's Mask. No es del todo cierto pero se cree que es así ya que Link emprende su viaje para reencontrarse con un viejo amigo y seguido de esto se escucha el sonido característico de la hada. 
-3. The Legend Of Zelda: Twilight Princess. Como la anterior, es sólo una teoría pero se cree que divaga por el Templo Del Tiempo.
-
-## **Diálogos**
-
-* Inglés: «Hello!» Traducción española: ¡Hola!
-* Inglés: «What's up?!» Traducción española: ¿Qué pasa?
-* Inglés: «Hey!» Traducción española: ¡Ey!
-* Inglés: «Look!» Traducción española: ¡Mira!
-* Inglés: «Listen!» Traducción española: ¡Escúchame!
-* Inglés: «Watch out!» Traducción española: ¡Cuidado!
+1. The Legend Of Zelda: Majora's Mask. 
 
 ## **Curiosidades**
 
-* En japonés, el nombre de Navi es (ナビィ Nabyi ). Su nombre deriva del verbo japonés "navegar" (ナビ る nabiru). Osawa dice que Navi fue nombrada así por "Navigator" que significa Navegador/a en español.
-* En la Batalla Final contra Ganondorf, Navi le dice a Link que no puede ayudarlo debido a que las ondas de oscuridad no le permiten acercarse. Sin embargo, si Link usa el Gancho para acercarse cuando esté paralizado, Navi se posará sobre Ganondorf y dirá "watch out! (cuidado)" al apuntar y disparar.
-* Navi es uno de los pocos personajes que tiene diálogos con audio.
-* Cuando se toca la Canción de Saria ella preguntará: «Quieres hablar con Saria, ¡¿no?!», lo cual puede decir que Navi se siente celosa de Saria.
+* Es posible que sea una contraparte terminiana de Navi.
+* Si Link decide entrar a la Luna detenida después de la primera vez, Taya detiene a Tael en medio de un discurso sobre la máscara diciendo que ella ya lo sabe.
+* Taya y su hermano parecen ser bien conocidos en la Ciudad Reloj, por lo menos con los Bombers. Después de que Link recibe el Cuaderno de los Bomber de parte de Jim, este se dirige directamente a Taya, diciéndole que le informe a Skull Kid que ya no es un miembro de los Bombers. También, si Link se dirige a uno de los Bomber en su forma de Goron o Zora, estos preguntarán: "¿Por qué Taya está contigo?".
 
-> Majora's Mask: 
+Tael
+------
+
+
+Tael| <img align= "center" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/Tael_artwork_MM3D.png"> |
+---|---|
+Aparece en| Majora's Mask|
+Raza| Hada
+Sexo| Masculino
+Familia| Taya (hermana)
+
+-----------------------------
+
+ > Pantano, Montaña, Océano, Cañón. Rápido... Los cuatro que allí se encuentran... Tráelos aquí... 
+
+## **Apariciones**
+
+1. The Legend Of Zelda: Majora's Mask. 
+
+## **Curiosidades**
+
+* El esquema de color oscuro de Tael es único para un hada, ya que la mayoría emiten una luz blanca suave. Esta característica diferencial puede ser debido a que Tael es un hada masculina.
+* En las primeras versiones del juego, Tael originalmente era blanco con un brillo púrpura a su alrededor.
+* Junto al hada Leaf de Phantom Hourglass, Tael es la única hada masculina en toda la saga de Zelda.
+
+> Ocarina Of Time: 
 
 > Volver al inicio: [Home] (https://github.com/Wander97/ClassExample/wiki)
