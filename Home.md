@@ -14,7 +14,8 @@ Bienvenido a la Wiki de las hadas que aparecen en el mundo de The Legend of Zeld
 * Majora's Mask
 ------------------
 
-<img align= "center" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/SI_3DS_TheLegendOfZeldaMajorasMask3D_image1600w.png">
+[![](https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/SI_3DS_TheLegendOfZeldaMajorasMask3D_image1600w.png)](https://github.com/Wander97/ClassExample/wiki/Majora's-Mask)
+ 
 
 _____________________________
 <img align= "left" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/1783686_1.jpg">
