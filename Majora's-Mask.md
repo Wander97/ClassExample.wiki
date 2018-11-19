@@ -2,9 +2,9 @@ Taya
 ------
 
 
-Taya| <img align= "center" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/MM3D_Tatl.png"> |
----|---|
-Aparece en| Majora's Mask|
+Taya| <img align= "center" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/MM3D_Tatl.png"> 
+---|---
+Aparece en| Majora's Mask
 Raza| Hada
 Sexo| Femenino
 Familia| Tael (hermano)
