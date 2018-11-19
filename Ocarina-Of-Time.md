@@ -1,10 +1,8 @@
 Navi
 ------
-
-
-Navi| <img align= "center" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/navi_by_polarstar-dc3ly6z.png"> |
----|---|
-Aparece en| Ocarina of Time|
+Navi | <img align= "center" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/navi_by_polarstar-dc3ly6z.png"> 
+---|---
+Aparece en| Ocarina of Time
 Raza| Hada
 Sexo| Femenino
 
