@@ -34,6 +34,5 @@ Sexo| Femenino
 * Navi es uno de los pocos personajes que tiene diálogos con audio.
 * Cuando se toca la Canción de Saria ella preguntará: «Quieres hablar con Saria, ¡¿no?!», lo cual puede decir que Navi se siente celosa de Saria.
 
-> Majora's Mask: 
-
-> Volver al inicio: [Home] (https://github.com/Wander97/ClassExample/wiki)
+> [Majora's Mask](https://github.com/Wander97/ClassExample/wiki/Majora's-Mask) 
+> [Volver al inicio](https://github.com/Wander97/ClassExample/wiki)
