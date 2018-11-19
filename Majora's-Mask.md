@@ -48,6 +48,6 @@ Familia| Taya (hermana)
 * En las primeras versiones del juego, Tael originalmente era blanco con un brillo púrpura a su alrededor.
 * Junto al hada Leaf de Phantom Hourglass, Tael es la única hada masculina en toda la saga de Zelda.
 
-> Ocarina Of Time: 
-
-> Volver al inicio: [Home] (https://github.com/Wander97/ClassExample/wiki)
+> [Ocarina Of Time](https://github.com/Wander97/ClassExample/wiki/Ocarina-Of-Time)  
+ 
+> [Volver al inicio](https://github.com/Wander97/ClassExample/wiki)
