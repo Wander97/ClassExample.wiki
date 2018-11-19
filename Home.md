@@ -9,7 +9,7 @@ Bienvenido a la Wiki de las hadas que aparecen en el mundo de The Legend of Zeld
 * Ocarina of Time
 -----------------
 
-<img align= "center" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/2012-10-16_004407_3871065.jpg"> 
+[![Link!]<img align= "center" src="https://github.com/Wander97/ClassExample/blob/master/WIKIRESOURCES/2012-10-16_004407_3871065.jpg">] (https://github.com/Wander97/ClassExample/wiki/Ocarina-Of-Time)
 
 * Majora's Mask
 ------------------
